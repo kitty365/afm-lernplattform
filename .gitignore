@@ -1,0 +1,8 @@
+# Vorlesungs-PDFs und persönliche Daten nicht ins Repo
+Vorlesungen/
+Prüfungen/
+*.pdf
+afm_fortschritt.json
+validate.js
+.DS_Store
+.claude/
